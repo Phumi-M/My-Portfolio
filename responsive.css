@@ -1,0 +1,15 @@
+@media (max-width: 768px) {
+  .col-md-4 img {
+    margin: 0 auto;
+    display: block;
+  }
+
+  .about {
+    margin-left: 0;
+    justify-content: center;
+  }
+
+  .col-md-6 h1 {
+    text-align: center;
+  }
+}
